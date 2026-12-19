@@ -44,12 +44,12 @@ export default function LoginPage() {
 
         {/* Logo */}
         <div className="flex items-center gap-3 relative z-10">
-          <div className="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center shadow-lg shadow-amber-500/30">
-            <Wrench className="h-5 w-5 text-slate-950" strokeWidth={2.5} />
+          <div className="w-10 h-10 rounded-xl bg-amber-400 flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <Wrench className="h-5 w-5 text-emerald-950" strokeWidth={2.5} />
           </div>
           <div>
             <div className="text-lg font-bold text-white">Dhako Spare Parts</div>
-            <div className="text-xs text-amber-400/90 font-medium">Management System</div>
+            <div className="text-xs text-amber-300 font-medium">Management System</div>
           </div>
         </div>
 
@@ -85,7 +85,7 @@ export default function LoginPage() {
           {/* ===== MOBILE HERO (hidden on desktop) ===== */}
           <div className="lg:hidden flex flex-col items-center text-center mb-10">
             {/* Big Icon */}
-            <div className="w-24 h-24 rounded-3xl bg-slate-900 flex items-center justify-center shadow-2xl shadow-slate-900/40 mb-6 ring-2 ring-amber-500/40">
+            <div className="w-24 h-24 rounded-3xl bg-emerald-950 flex items-center justify-center shadow-2xl shadow-emerald-950/35 mb-6 ring-2 ring-amber-400/60">
               <Wrench className="h-12 w-12 text-amber-400" strokeWidth={2} />
             </div>
 
@@ -164,7 +164,7 @@ export default function LoginPage() {
 
             <Button
               type="submit"
-              className="w-full h-13 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-xl transition-all duration-200 shadow-lg shadow-slate-900/20 mt-2 text-base py-4"
+              className="w-full h-13 bg-emerald-900 hover:bg-emerald-800 text-white font-bold rounded-xl transition-all duration-200 shadow-lg shadow-emerald-950/25 mt-2 text-base py-4 border border-amber-400/30"
               disabled={isLoading}
             >
               {isLoading ? (

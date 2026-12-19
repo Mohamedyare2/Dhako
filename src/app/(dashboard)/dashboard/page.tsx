@@ -140,7 +140,7 @@ export default async function DashboardPage() {
               <h3 className="font-semibold text-slate-900">Iibkii Ugu Dambeeyay</h3>
               <p className="text-xs text-slate-500 mt-0.5">6 iib oo ugu dambeeyay</p>
             </div>
-            <a href="/sales" className="text-xs font-medium text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1">
+            <a href="/sales" className="text-xs font-medium text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
               View all <ArrowUpRight className="h-3 w-3" />
             </a>
           </div>
@@ -191,7 +191,7 @@ export default async function DashboardPage() {
               <h3 className="font-semibold text-slate-900">Low Stock Alert</h3>
               <p className="text-xs text-slate-500 mt-0.5">Alaabta dhammaanaysa</p>
             </div>
-            <a href="/products" className="text-xs font-medium text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1">
+            <a href="/products" className="text-xs font-medium text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
               View all <ArrowUpRight className="h-3 w-3" />
             </a>
           </div>

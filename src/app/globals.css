@@ -5,14 +5,14 @@
 @tailwind utilities;
 
 :root {
-  --background: #f4f6f9;
-  --foreground: #0b1324;
-  --navy-900: #0b1324;
-  --navy-800: #162033;
-  --navy-700: #293548;
-  --navy-600: #475569;
-  --navy-100: #e2e8f0;
-  --navy-50: #f1f5f9;
+  --background: #f4f9f6;
+  --foreground: #022c22;
+  --navy-900: #022c22;
+  --navy-800: #064e3b;
+  --navy-700: #065f46;
+  --navy-600: #047857;
+  --navy-100: #d1fae5;
+  --navy-50: #ecfdf5;
   --accent: #d97706;
   --accent-light: #fffbeb;
 }
@@ -49,14 +49,14 @@ body {
   }
 
   .nav-item {
-    color: #94a3b8;
+    color: #a7f3d0;
     border-right: 3px solid transparent;
     transition: all 0.18s ease;
   }
 
   .nav-item:hover {
-    background: rgba(255, 255, 255, 0.07);
-    color: #f8fafc;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
   }
 
   .card-hover {
@@ -64,20 +64,20 @@ body {
   }
 
   .card-hover:hover {
-    box-shadow: 0 10px 28px rgba(11, 19, 36, 0.1);
-    border-color: rgba(245, 158, 11, 0.35);
+    box-shadow: 0 10px 28px rgba(2, 44, 34, 0.12);
+    border-color: rgba(245, 158, 11, 0.45);
     transform: translateY(-1px);
   }
 
   .btn-primary {
-    background: #0b1324;
+    background: #064e3b;
     color: white;
     transition: all 0.18s ease;
   }
 
   .btn-primary:hover {
-    background: #162238;
-    box-shadow: 0 6px 16px rgba(11, 19, 36, 0.25);
+    background: #047857;
+    box-shadow: 0 6px 16px rgba(6, 78, 59, 0.28);
   }
 
   .table-row-hover {
@@ -85,11 +85,11 @@ body {
   }
 
   .table-row-hover:hover {
-    background: #eef2f7;
+    background: #ecfdf5;
   }
 
   .sidebar-gradient {
-    background: linear-gradient(180deg, #0b1324 0%, #162238 60%, #111a2e 100%);
+    background: linear-gradient(180deg, #022c22 0%, #064e3b 55%, #065f46 100%);
   }
 
   .fade-in {

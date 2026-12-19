@@ -100,25 +100,25 @@ export function Header({ setMobileMenuOpen }: { setMobileMenuOpen: (open: boolea
               variant="ghost"
               className="flex items-center gap-2 h-9 px-2.5 rounded-full hover:bg-slate-100 text-slate-700 border border-slate-200"
             >
-              <div className="w-6 h-6 rounded-full bg-amber-500 flex items-center justify-center shadow-sm shadow-amber-500/30">
-                <User className="h-3.5 w-3.5 text-slate-950" strokeWidth={2.4} />
+              <div className="w-6 h-6 rounded-full bg-emerald-800 flex items-center justify-center shadow-sm ring-1 ring-amber-400/60">
+                <User className="h-3.5 w-3.5 text-amber-300" strokeWidth={2.4} />
               </div>
               <span className="text-sm font-medium hidden sm:block">Account</span>
             </Button>
           </DropdownMenuTrigger>
-          <DropdownMenuContent align="end" className="w-52 shadow-xl border-slate-800 bg-slate-900 text-white">
-            <DropdownMenuLabel className="text-xs text-slate-400 font-normal">Logged in as</DropdownMenuLabel>
+          <DropdownMenuContent align="end" className="w-52 shadow-xl border-emerald-800 bg-emerald-950 text-white">
+            <DropdownMenuLabel className="text-xs text-emerald-300 font-normal">Logged in as</DropdownMenuLabel>
             <DropdownMenuLabel className="pt-0 text-white">{userRole}</DropdownMenuLabel>
-            <DropdownMenuSeparator className="bg-slate-800" />
+            <DropdownMenuSeparator className="bg-emerald-800" />
             {isAdmin && (
-              <DropdownMenuItem asChild className="focus:bg-slate-800 focus:text-white">
+              <DropdownMenuItem asChild className="focus:bg-emerald-900 focus:text-white">
                 <Link href="/settings" className="cursor-pointer">
                   <Settings className="mr-2 h-4 w-4 text-slate-400" />
                   Settings
                 </Link>
               </DropdownMenuItem>
             )}
-            {isAdmin && <DropdownMenuSeparator className="bg-slate-800" />}
+            {isAdmin && <DropdownMenuSeparator className="bg-emerald-800" />}
             <DropdownMenuItem
               onClick={handleLogout}
               className="text-red-400 focus:text-red-400 focus:bg-red-950/50 cursor-pointer"

@@ -94,8 +94,8 @@ export function Sidebar() {
       {/* Logo */}
       <div className="flex h-16 items-center px-5 border-b border-white/10 shrink-0">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-amber-500 flex items-center justify-center shadow-lg shadow-amber-500/30">
-            <Wrench className="h-4.5 w-4.5 text-slate-950" strokeWidth={2.5} />
+          <div className="w-8 h-8 rounded-lg bg-amber-400 flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <Wrench className="h-4.5 w-4.5 text-emerald-950" strokeWidth={2.5} />
           </div>
           <div>
             <div className="text-[15px] font-bold text-white leading-none tracking-tight">Dhako</div>
@@ -109,7 +109,7 @@ export function Sidebar() {
         {filteredNavGroups.map((group) => (
           <div key={group.label}>
             <div className="px-3 mb-1.5">
-              <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-slate-500">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-emerald-300/70">
                 {group.label}
               </span>
             </div>
@@ -123,19 +123,19 @@ export function Sidebar() {
                     className={cn(
                       "flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 group relative",
                       isActive
-                        ? "bg-blue-500/15 text-blue-400 border border-blue-500/20"
-                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+                        ? "bg-amber-400/15 text-amber-300 border border-amber-400/30"
+                        : "text-emerald-100/75 hover:bg-white/10 hover:text-white"
                     )}
                   >
                     <item.icon
                       className={cn(
                         "h-4 w-4 shrink-0 transition-colors",
-                        isActive ? "text-blue-400" : "text-slate-500 group-hover:text-slate-300"
+                        isActive ? "text-amber-300" : "text-emerald-300/70 group-hover:text-white"
                       )}
                     />
                     <span className="truncate">{item.label}</span>
                     {isActive && (
-                      <ChevronRight className="h-3 w-3 ml-auto text-blue-400/60" />
+                      <ChevronRight className="h-3 w-3 ml-auto text-amber-300/80" />
                     )}
                   </Link>
                 );
@@ -148,12 +148,12 @@ export function Sidebar() {
       {/* Footer */}
       <div className="p-4 border-t border-white/10 shrink-0">
         <div className="flex items-center gap-2.5 px-1">
-          <div className="w-7 h-7 rounded-full bg-slate-600 flex items-center justify-center text-xs font-semibold text-slate-300">
+          <div className="w-7 h-7 rounded-full bg-amber-400 flex items-center justify-center text-xs font-bold text-emerald-950">
             D
           </div>
           <div>
-            <div className="text-xs font-medium text-slate-300">Dhako System</div>
-            <div className="text-[10px] text-slate-500">© {new Date().getFullYear()}</div>
+            <div className="text-xs font-medium text-emerald-100">Dhako System</div>
+            <div className="text-[10px] text-emerald-300/70">© {new Date().getFullYear()}</div>
           </div>
         </div>
       </div>
