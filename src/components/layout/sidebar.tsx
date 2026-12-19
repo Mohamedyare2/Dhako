@@ -5,14 +5,16 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import {
   LayoutDashboard,
-  Package,
-  ShoppingCart,
+  Cog,
+  Receipt,
   Users,
-  CreditCard,
+  Wallet,
   Settings,
-  Archive,
-  TrendingUp,
+  Warehouse,
+  BarChart3,
   Landmark,
+  Tags,
+  Wrench,
   ChevronRight,
 } from "lucide-react";
 
@@ -21,28 +23,28 @@ const navGroups = [
     label: "Overview",
     items: [
       { href: "/dashboard", icon: LayoutDashboard, label: "Dashboard" },
-      { href: "/reports", icon: TrendingUp, label: "Warbixinta" },
+      { href: "/reports", icon: BarChart3, label: "Warbixinta" },
     ],
   },
   {
     label: "Alaabta",
     items: [
-      { href: "/products", icon: Package, label: "Products" },
-      { href: "/inventory", icon: Archive, label: "Inventory" },
-      { href: "/categories", icon: Settings, label: "Categories" },
+      { href: "/products", icon: Cog, label: "Products" },
+      { href: "/inventory", icon: Warehouse, label: "Inventory" },
+      { href: "/categories", icon: Tags, label: "Categories" },
     ],
   },
   {
     label: "Ganacsiga",
     items: [
-      { href: "/sales", icon: ShoppingCart, label: "Sales" },
+      { href: "/sales", icon: Receipt, label: "Sales" },
       { href: "/customers", icon: Users, label: "Customers" },
     ],
   },
   {
     label: "Deymaha",
     items: [
-      { href: "/credit", icon: CreditCard, label: "Deynta Macaamiisha" },
+      { href: "/credit", icon: Wallet, label: "Deynta Macaamiisha" },
       { href: "/business-debts", icon: Landmark, label: "Deynta Meheradda" },
     ],
   },
@@ -92,12 +94,12 @@ export function Sidebar() {
       {/* Logo */}
       <div className="flex h-16 items-center px-5 border-b border-white/10 shrink-0">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-blue-500 flex items-center justify-center shadow-lg shadow-blue-500/30">
-            <Package className="h-4.5 w-4.5 text-white" strokeWidth={2.5} />
+          <div className="w-8 h-8 rounded-lg bg-amber-500 flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <Wrench className="h-4.5 w-4.5 text-slate-950" strokeWidth={2.5} />
           </div>
           <div>
             <div className="text-[15px] font-bold text-white leading-none tracking-tight">Dhako</div>
-            <div className="text-[10px] text-slate-400 mt-0.5 font-medium tracking-wide uppercase">Spare Parts</div>
+            <div className="text-[10px] text-amber-400/90 mt-0.5 font-medium tracking-wide uppercase">Spare Parts</div>
           </div>
         </div>
       </div>

@@ -6,7 +6,7 @@ import { createClient } from "@/lib/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { AlertTriangle, Eye, EyeOff, Lock, Mail, Package } from "lucide-react";
+import { AlertTriangle, Eye, EyeOff, Lock, Mail, Wrench } from "lucide-react";
 
 export default function LoginPage() {
   const [email, setEmail] = useState("");
@@ -38,18 +38,18 @@ export default function LoginPage() {
       {/* ===== LEFT PANEL — Desktop only branding ===== */}
       <div className="hidden lg:flex lg:w-[45%] sidebar-gradient flex-col justify-between p-12 relative overflow-hidden">
         {/* Decorative blobs */}
-        <div className="absolute top-0 right-0 w-72 h-72 bg-blue-500/10 rounded-full -translate-y-1/2 translate-x-1/2" />
-        <div className="absolute bottom-0 left-0 w-56 h-56 bg-blue-500/8 rounded-full translate-y-1/2 -translate-x-1/2" />
+        <div className="absolute top-0 right-0 w-72 h-72 bg-amber-500/12 rounded-full -translate-y-1/2 translate-x-1/2" />
+        <div className="absolute bottom-0 left-0 w-56 h-56 bg-amber-500/8 rounded-full translate-y-1/2 -translate-x-1/2" />
         <div className="absolute top-1/2 right-12 w-32 h-32 bg-white/3 rounded-2xl rotate-12" />
 
         {/* Logo */}
         <div className="flex items-center gap-3 relative z-10">
-          <div className="w-10 h-10 rounded-xl bg-blue-500 flex items-center justify-center shadow-lg shadow-blue-500/30">
-            <Package className="h-5 w-5 text-white" strokeWidth={2.5} />
+          <div className="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center shadow-lg shadow-amber-500/30">
+            <Wrench className="h-5 w-5 text-slate-950" strokeWidth={2.5} />
           </div>
           <div>
             <div className="text-lg font-bold text-white">Dhako Spare Parts</div>
-            <div className="text-xs text-slate-400 font-medium">Management System</div>
+            <div className="text-xs text-amber-400/90 font-medium">Management System</div>
           </div>
         </div>
 
@@ -57,7 +57,7 @@ export default function LoginPage() {
         <div className="relative z-10">
           <h2 className="text-4xl font-bold text-white leading-tight mb-4">
             Maamul<br />
-            <span className="text-blue-400">Meheradda</span><br />
+            <span className="text-amber-400">Meheradda</span><br />
             si Fudud
           </h2>
           <p className="text-slate-400 text-base leading-relaxed max-w-xs">
@@ -85,15 +85,15 @@ export default function LoginPage() {
           {/* ===== MOBILE HERO (hidden on desktop) ===== */}
           <div className="lg:hidden flex flex-col items-center text-center mb-10">
             {/* Big Icon */}
-            <div className="w-24 h-24 rounded-3xl bg-slate-900 flex items-center justify-center shadow-2xl shadow-slate-900/40 mb-6">
-              <Package className="h-12 w-12 text-white" strokeWidth={2} />
+            <div className="w-24 h-24 rounded-3xl bg-slate-900 flex items-center justify-center shadow-2xl shadow-slate-900/40 mb-6 ring-2 ring-amber-500/40">
+              <Wrench className="h-12 w-12 text-amber-400" strokeWidth={2} />
             </div>
 
             {/* Big Title */}
             <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight">
               Dhako
             </h1>
-            <h2 className="text-2xl font-extrabold text-blue-600 tracking-tight mb-2">
+            <h2 className="text-2xl font-extrabold text-amber-600 tracking-tight mb-2">
               Spare Parts
             </h2>
             <p className="text-sm text-slate-500 max-w-xs leading-relaxed">

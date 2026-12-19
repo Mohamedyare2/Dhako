@@ -1,5 +1,5 @@
 import { createClient } from "@/lib/supabase/server"
-import { Package, ShoppingCart, AlertTriangle, CreditCard, TrendingUp, ArrowUpRight, ArrowDownRight } from "lucide-react"
+import { Cog, ShoppingCart, AlertTriangle, Wallet, TrendingUp, ArrowUpRight, ArrowDownRight } from "lucide-react"
 
 export default async function DashboardPage() {
   const supabase = createClient()
@@ -38,9 +38,9 @@ export default async function DashboardPage() {
       value: totalProducts ?? 0,
       suffix: "",
       desc: "Active items in inventory",
-      icon: Package,
-      iconBg: "bg-blue-50",
-      iconColor: "text-blue-600",
+      icon: Cog,
+      iconBg: "bg-amber-50",
+      iconColor: "text-amber-600",
       trend: null,
     },
     {
@@ -69,7 +69,7 @@ export default async function DashboardPage() {
       value: openCredit.toFixed(2),
       suffix: "$",
       desc: "Uncollected customer debt",
-      icon: CreditCard,
+      icon: Wallet,
       iconBg: "bg-rose-50",
       iconColor: "text-rose-600",
       trend: "down",
@@ -198,7 +198,7 @@ export default async function DashboardPage() {
           <div className="divide-y divide-slate-100">
             {!lowStockItems || lowStockItems.length === 0 ? (
               <div className="px-6 py-10 text-center">
-                <Package className="h-8 w-8 text-slate-300 mx-auto mb-2" />
+                <Cog className="h-8 w-8 text-slate-300 mx-auto mb-2" />
                 <p className="text-sm text-slate-400">Alaab dhammaanaysa ma jirto</p>
               </div>
             ) : (

@@ -100,8 +100,8 @@ export function Header({ setMobileMenuOpen }: { setMobileMenuOpen: (open: boolea
               variant="ghost"
               className="flex items-center gap-2 h-9 px-2.5 rounded-full hover:bg-slate-100 text-slate-700 border border-slate-200"
             >
-              <div className="w-6 h-6 rounded-full bg-slate-800 flex items-center justify-center">
-                <User className="h-3.5 w-3.5 text-white" />
+              <div className="w-6 h-6 rounded-full bg-amber-500 flex items-center justify-center shadow-sm shadow-amber-500/30">
+                <User className="h-3.5 w-3.5 text-slate-950" strokeWidth={2.4} />
               </div>
               <span className="text-sm font-medium hidden sm:block">Account</span>
             </Button>
