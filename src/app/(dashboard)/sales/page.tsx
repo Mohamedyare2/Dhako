@@ -49,7 +49,7 @@ export default async function SalesPage() {
           <p className="text-slate-500 text-sm mt-0.5">View and manage daily sales activity</p>
         </div>
         <Link href="/sales/new">
-          <Button className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
+          <Button className="bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
             <Plus className="mr-2 h-4 w-4" />
             New Sale
           </Button>

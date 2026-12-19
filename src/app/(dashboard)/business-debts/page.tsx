@@ -45,7 +45,7 @@ export default async function BusinessDebtsPage({
           <p className="text-slate-500 text-sm mt-0.5">Accounts Payable — Deymaha shirkadaha ama dadka kale lagu leeyahay</p>
         </div>
         <Link href="/business-debts/new">
-          <Button className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
+          <Button className="bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
             <Plus className="mr-2 h-4 w-4" />
             Ku Dar Deyn
           </Button>

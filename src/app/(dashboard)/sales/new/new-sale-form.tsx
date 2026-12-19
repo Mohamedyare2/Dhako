@@ -262,7 +262,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
       <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 print:bg-white print:p-0">
         <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden print:shadow-none print:rounded-none print:max-w-none" id="receipt">
           {/* Header */}
-          <div className="bg-slate-900 text-white p-6 text-center print:bg-slate-900">
+          <div className="bg-emerald-900 text-white p-6 text-center print:bg-emerald-900">
             <div className="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-3">
               <CheckCircle2 className="h-8 w-8 text-emerald-400" />
             </div>
@@ -337,7 +337,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
           <div className="p-4 border-t border-slate-100 flex gap-3 print:hidden">
             <Button
               onClick={handlePrint}
-              className="flex-1 bg-slate-900 hover:bg-slate-800 text-white h-11 rounded-xl font-medium"
+              className="flex-1 bg-emerald-900 hover:bg-emerald-800 text-white h-11 rounded-xl font-medium"
             >
               <Printer className="h-4 w-4 mr-2" />
               Daabac (Print)
@@ -366,7 +366,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
       <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 print:bg-white print:p-0">
         <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden print:shadow-none print:rounded-none print:max-w-none" id="quotation">
           {/* Header */}
-          <div className="bg-slate-900 text-white p-6 text-center print:bg-slate-900">
+          <div className="bg-emerald-900 text-white p-6 text-center print:bg-emerald-900">
             <div className="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-3">
               <FileText className="h-8 w-8 text-blue-400" />
             </div>
@@ -444,7 +444,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
           <div className="p-4 border-t border-slate-100 flex gap-3 print:hidden">
             <Button
               onClick={() => window.print()}
-              className="flex-1 bg-slate-900 hover:bg-slate-800 text-white h-11 rounded-xl font-medium"
+              className="flex-1 bg-emerald-900 hover:bg-emerald-800 text-white h-11 rounded-xl font-medium"
             >
               <Printer className="h-4 w-4 mr-2" />
               Daabac (Print)
@@ -489,7 +489,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
                 onClick={() => handleProductSelect(p)}
                 className={`p-3 rounded-xl border cursor-pointer transition-all ${
                   selectedProductId === p.id
-                    ? 'border-blue-500 bg-blue-50 ring-1 ring-blue-500'
+                    ? 'border-amber-500 bg-emerald-50 ring-1 ring-emerald-600'
                     : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50'
                 }`}
               >
@@ -534,7 +534,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
               type="button"
               onClick={handleAddToCart}
               disabled={!selectedProductId}
-              className="h-9 bg-blue-600 hover:bg-blue-700 text-white shadow-sm px-6"
+              className="h-9 bg-emerald-700 hover:bg-emerald-800 text-white shadow-sm px-6"
             >
               <Plus className="h-4 w-4 mr-2" />
               Add
@@ -551,7 +551,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
               <ShoppingCart className="h-5 w-5 text-slate-400" />
               Cart (Liiska)
             </h3>
-            <span className="bg-slate-900 text-white text-xs font-bold px-2 py-1 rounded-full">
+            <span className="bg-emerald-900 text-white text-xs font-bold px-2 py-1 rounded-full">
               {cart.length} items
             </span>
           </div>
@@ -633,7 +633,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
                 setShowQuotation(true);
               }}
               variant="outline"
-              className="w-full h-10 rounded-xl border-blue-200 text-blue-700 hover:bg-blue-50 font-medium"
+              className="w-full h-10 rounded-xl border-emerald-200 text-emerald-800 hover:bg-emerald-50 font-medium"
             >
               <FileText className="h-4 w-4 mr-2" />
               Warqadda Qiimaha (Quotation)
@@ -644,11 +644,11 @@ export default function NewSaleForm({ products, customers }: { products: Product
                 <Label className="text-xs font-semibold text-slate-700 uppercase tracking-wider mb-3 block">Customer Info</Label>
                 <div className="flex items-center gap-4 mb-3">
                   <label className="flex items-center gap-2 text-sm cursor-pointer">
-                    <input type="radio" checked={isWalkIn} onChange={() => setIsWalkIn(true)} className="text-blue-600 focus:ring-blue-500" />
+                    <input type="radio" checked={isWalkIn} onChange={() => setIsWalkIn(true)} className="text-emerald-700 focus:ring-emerald-600" />
                     Walk-in (Caadi)
                   </label>
                   <label className="flex items-center gap-2 text-sm cursor-pointer">
-                    <input type="radio" checked={!isWalkIn} onChange={() => setIsWalkIn(false)} className="text-blue-600 focus:ring-blue-500" />
+                    <input type="radio" checked={!isWalkIn} onChange={() => setIsWalkIn(false)} className="text-emerald-700 focus:ring-emerald-600" />
                     Macmiil Diiwaangashan
                   </label>
                 </div>
@@ -731,7 +731,7 @@ export default function NewSaleForm({ products, customers }: { products: Product
                     { id: 'credit', label: 'Deyn' }
                   ].map(opt => (
                     <label key={opt.id} className={`flex items-center justify-center p-2 rounded-lg border cursor-pointer text-sm font-medium transition-all ${
-                      paymentStatus === opt.id ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
+                      paymentStatus === opt.id ? 'bg-emerald-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
                     }`}>
                       <input type="radio" className="sr-only" checked={paymentStatus === opt.id} onChange={() => setPaymentStatus(opt.id)} />
                       {opt.label}

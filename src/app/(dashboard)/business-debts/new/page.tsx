@@ -93,7 +93,7 @@ export default function AddBusinessDebtPage() {
               <Button type="button" variant="outline" onClick={() => router.back()} className="flex-1 rounded-xl border-slate-200 h-10">
                 Cancel
               </Button>
-              <Button type="submit" className="flex-1 bg-slate-900 hover:bg-slate-800 text-white rounded-xl h-10 font-medium shadow-sm" disabled={loading}>
+              <Button type="submit" className="flex-1 bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl h-10 font-medium shadow-sm" disabled={loading}>
                 {loading ? (
                   <span className="flex items-center gap-2">
                     <span className="h-3.5 w-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin" />

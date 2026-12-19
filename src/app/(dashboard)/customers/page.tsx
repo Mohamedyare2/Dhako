@@ -92,12 +92,12 @@ export default async function CustomersPage({
                       className="flex items-center gap-3 group"
                       title="Guji si aad u furto Profile-ka macmiilkan"
                     >
-                      <div className="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-blue-100 flex items-center justify-center text-sm font-semibold text-slate-600 group-hover:text-blue-700 transition-colors shrink-0">
+                      <div className="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-emerald-100 flex items-center justify-center text-sm font-semibold text-slate-600 group-hover:text-emerald-800 transition-colors shrink-0">
                         {c.name?.charAt(0)?.toUpperCase() || "?"}
                       </div>
                       <div className="flex flex-col">
-                        <span className="font-medium text-slate-900 group-hover:text-blue-600 transition-colors">{c.name}</span>
-                        <span className="text-[11px] text-blue-600 font-normal group-hover:underline">Eeg Profile →</span>
+                        <span className="font-medium text-slate-900 group-hover:text-emerald-700 transition-colors">{c.name}</span>
+                        <span className="text-[11px] text-emerald-700 font-normal group-hover:underline">Eeg Profile →</span>
                       </div>
                     </Link>
                   </TableCell>

@@ -20,7 +20,7 @@ export default async function CategoriesPage() {
           <p className="text-slate-500">Noocyada kala duwan ee alaabta (Filters, Oils, etc.)</p>
         </div>
         <Link href="/categories/new">
-          <Button className="bg-slate-900 hover:bg-slate-800 text-white">
+          <Button className="bg-emerald-900 hover:bg-emerald-800 text-white">
             <Plus className="mr-2 h-4 w-4" />
             Ku Dar Qayb
           </Button>

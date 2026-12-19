@@ -130,7 +130,7 @@ export default function SettingsPage() {
 
             <Button 
               type="submit" 
-              className="bg-slate-900 hover:bg-slate-800 rounded-xl h-10 font-medium text-white shadow-sm" 
+              className="bg-emerald-900 hover:bg-emerald-800 rounded-xl h-10 font-medium text-white shadow-sm" 
               disabled={loading}
             >
               {loading ? (

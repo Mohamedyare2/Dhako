@@ -70,7 +70,7 @@ export function EditCustomerDebtDialog({ debt }: { debt: CreditAccount }) {
             <Input id="description" name="description" defaultValue={debt.description} className="h-10 border-slate-200 rounded-xl" />
           </div>
 
-          <Button type="submit" className="w-full bg-slate-900 text-white rounded-xl h-10 font-medium" disabled={loading}>
+          <Button type="submit" className="w-full bg-emerald-900 text-white rounded-xl h-10 font-medium" disabled={loading}>
             {loading ? "Wuu kaydinayaa..." : "Update (Cusbooneysii)"}
           </Button>
         </form>

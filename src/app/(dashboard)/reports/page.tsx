@@ -109,7 +109,7 @@ export default async function ReportsPage({
               href={`/reports?filter=${btn.val}`}
               className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all ${
                 filter === btn.val
-                  ? "bg-slate-900 text-white shadow-sm"
+                  ? "bg-emerald-900 text-white shadow-sm"
                   : "bg-white border border-slate-200 text-slate-600 hover:bg-slate-50"
               }`}
             >
@@ -126,7 +126,7 @@ export default async function ReportsPage({
               required
               className="border border-slate-200 rounded-xl px-3 py-1 text-xs h-8 bg-white focus:outline-none focus:border-slate-900"
             />
-            <button type="submit" className="bg-slate-900 text-white px-3 py-1 rounded-xl text-xs font-medium h-8 hover:bg-slate-800 transition-colors">
+            <button type="submit" className="bg-emerald-900 text-white px-3 py-1 rounded-xl text-xs font-medium h-8 hover:bg-emerald-800 transition-colors">
               Filter
             </button>
           </form>
@@ -143,7 +143,7 @@ export default async function ReportsPage({
           <div className="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm card-hover">
             <div className="flex items-center justify-between mb-4">
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Revenue</span>
-              <div className="w-9 h-9 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600">
+              <div className="w-9 h-9 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700">
                 <DollarSign className="h-5 w-5" />
               </div>
             </div>
@@ -167,9 +167,9 @@ export default async function ReportsPage({
 
               {/* Profit */}
               <div className="sidebar-gradient text-white rounded-2xl p-6 shadow-lg shadow-slate-900/10 card-hover border border-white/10 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full translate-x-10 -translate-y-10 pointer-events-none" />
+                <div className="absolute top-0 right-0 w-32 h-32 bg-amber-400/15 rounded-full translate-x-10 -translate-y-10 pointer-events-none" />
                 <div className="flex items-center justify-between mb-4 relative z-10">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-blue-300">Net Profit</span>
+                  <span className="text-xs font-semibold uppercase tracking-wider text-amber-300">Net Profit</span>
                   <div className="w-9 h-9 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 border border-emerald-500/30">
                     <TrendingUp className="h-5 w-5" />
                   </div>

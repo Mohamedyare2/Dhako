@@ -56,7 +56,7 @@ export default function AddCategoryPage() {
             </div>
 
             <div className="pt-4">
-              <Button type="submit" className="w-full bg-slate-900 text-white hover:bg-slate-800" disabled={loading}>
+              <Button type="submit" className="w-full bg-emerald-900 text-white hover:bg-emerald-800" disabled={loading}>
                 {loading ? "Saving..." : "Save Category"}
               </Button>
             </div>

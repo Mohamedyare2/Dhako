@@ -38,7 +38,7 @@ export function AddCustomerDialog() {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
+        <Button className="bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
           <Plus className="mr-2 h-4 w-4" />
           Ku Dar Macaamiil
         </Button>
@@ -63,7 +63,7 @@ export function AddCustomerDialog() {
             <Label htmlFor="notes" className="text-sm font-medium text-slate-700">Faahfaahin (Notes)</Label>
             <Input id="notes" name="notes" placeholder="Tusaale: Waa macmiil joogto ah" className="h-10 border-slate-200 rounded-xl focus:border-slate-900" />
           </div>
-          <Button type="submit" className="w-full bg-slate-900 hover:bg-slate-800 text-white rounded-xl h-10 font-medium" disabled={loading}>
+          <Button type="submit" className="w-full bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl h-10 font-medium" disabled={loading}>
             {loading ? "Wuu xareynayaa..." : "Save (Kaydi)"}
           </Button>
         </form>
@@ -116,7 +116,7 @@ export function EditCustomerDialog({ customer }: { customer: Customer }) {
             <Label htmlFor="notes" className="text-sm font-medium text-slate-700">Faahfaahin (Notes)</Label>
             <Input id="notes" name="notes" defaultValue={customer.notes} className="h-10 border-slate-200 rounded-xl" />
           </div>
-          <Button type="submit" className="w-full bg-slate-900 text-white rounded-xl h-10 font-medium" disabled={loading}>
+          <Button type="submit" className="w-full bg-emerald-900 text-white rounded-xl h-10 font-medium" disabled={loading}>
             {loading ? "Wuu kaydinayaa..." : "Update (Cusbooneysii)"}
           </Button>
         </form>

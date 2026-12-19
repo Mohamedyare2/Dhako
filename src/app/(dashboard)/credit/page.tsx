@@ -80,7 +80,7 @@ export default async function CreditAccountsPage({
           <p className="text-slate-500 text-sm mt-0.5">Deymaha macaamiisha lagu leeyahay</p>
         </div>
         <Link href="/credit/new">
-          <Button className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
+          <Button className="bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
             <Plus className="mr-2 h-4 w-4" />
             Ku Dar Deyn Cusub
           </Button>
@@ -158,17 +158,17 @@ export default async function CreditAccountsPage({
                     {customerIdentifier ? (
                       <Link
                         href={`/credit/customer/${customerIdentifier}`}
-                        className="inline-flex items-center gap-2.5 font-medium text-blue-600 hover:text-blue-800 transition-all group"
+                        className="inline-flex items-center gap-2.5 font-medium text-emerald-700 hover:text-emerald-900 transition-all group"
                         title={`Guji si aad u furto Profile-ka ${displayName}`}
                       >
-                        <div className="w-8 h-8 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 transition-all shrink-0">
+                        <div className="w-8 h-8 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-800 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-emerald-700 group-hover:text-white group-hover:border-blue-600 transition-all shrink-0">
                           {displayName.charAt(0).toUpperCase()}
                         </div>
                         <div className="flex flex-col">
-                          <span className="font-semibold text-slate-900 group-hover:text-blue-600 leading-tight transition-colors">
+                          <span className="font-semibold text-slate-900 group-hover:text-emerald-700 leading-tight transition-colors">
                             {displayName}
                           </span>
-                          <span className="text-[11px] text-blue-600 font-medium group-hover:underline flex items-center gap-0.5 mt-0.5">
+                          <span className="text-[11px] text-emerald-700 font-medium group-hover:underline flex items-center gap-0.5 mt-0.5">
                             Profile-ka & Taariikhda →
                           </span>
                         </div>

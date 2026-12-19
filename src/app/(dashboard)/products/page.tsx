@@ -44,7 +44,7 @@ export default async function ProductsPage({
         </div>
         {isAdmin && (
           <Link href="/products/new">
-            <Button className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
+            <Button className="bg-emerald-900 hover:bg-emerald-800 text-white rounded-xl shadow-sm h-10 px-4 font-medium">
               <Plus className="mr-2 h-4 w-4" />
               Add Product
             </Button>
@@ -132,7 +132,7 @@ export default async function ProductsPage({
                   <TableCell className="text-right pr-6">
                     <form className="flex items-center justify-end gap-1">
                        <Link href={`/products/${product.id}`}>
-                         <Button type="button" variant="ghost" size="icon" className="h-8 w-8 text-slate-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg">
+                         <Button type="button" variant="ghost" size="icon" className="h-8 w-8 text-slate-500 hover:text-emerald-700 hover:bg-emerald-50 rounded-lg">
                            <Edit className="h-4 w-4" />
                          </Button>
                        </Link>

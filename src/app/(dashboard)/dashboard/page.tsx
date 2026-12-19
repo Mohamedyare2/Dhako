@@ -1,5 +1,6 @@
 import { createClient } from "@/lib/supabase/server"
-import { Cog, ShoppingCart, AlertTriangle, Wallet, TrendingUp, ArrowUpRight, ArrowDownRight } from "lucide-react"
+import Link from "next/link"
+import { Cog, Receipt, AlertTriangle, Wallet, TrendingUp, ArrowUpRight, ArrowDownRight, Wrench, Warehouse, Plus } from "lucide-react"
 
 export default async function DashboardPage() {
   const supabase = createClient()
@@ -41,6 +42,7 @@ export default async function DashboardPage() {
       icon: Cog,
       iconBg: "bg-amber-50",
       iconColor: "text-amber-600",
+      topBorder: "border-t-4 border-t-amber-500",
       trend: null,
     },
     {
@@ -51,6 +53,7 @@ export default async function DashboardPage() {
       icon: AlertTriangle,
       iconBg: "bg-amber-50",
       iconColor: "text-amber-600",
+      topBorder: "border-t-4 border-t-amber-600",
       trend: "warn",
     },
     {
@@ -60,7 +63,8 @@ export default async function DashboardPage() {
       desc: "Wadarta faa'iidada maanta",
       icon: TrendingUp,
       iconBg: "bg-emerald-50",
-      iconColor: "text-emerald-600",
+      iconColor: "text-emerald-700",
+      topBorder: "border-t-4 border-t-emerald-600",
       trend: "up",
       adminOnly: true,
     },
@@ -72,6 +76,7 @@ export default async function DashboardPage() {
       icon: Wallet,
       iconBg: "bg-rose-50",
       iconColor: "text-rose-600",
+      topBorder: "border-t-4 border-t-rose-500",
       trend: "down",
       adminOnly: true,
     },
@@ -89,10 +94,47 @@ export default async function DashboardPage() {
 
   return (
     <div className="space-y-8 fade-in">
-      {/* Page Header */}
-      <div>
-        <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Dashboard Overview</h2>
-        <p className="text-slate-500 mt-0.5">Xaaladda guud ee meheradda maanta</p>
+      {/* Green & Gold Executive Banner */}
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-950 via-emerald-900 to-emerald-800 p-6 text-white shadow-lg border border-amber-400/25">
+        <div className="absolute -right-8 -top-8 h-40 w-40 rounded-full bg-amber-400/10" />
+        <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-4">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-emerald-950 shadow-md shadow-amber-500/30">
+              <Wrench className="h-6 w-6" strokeWidth={2.3} />
+            </div>
+            <div>
+              <span className="inline-block rounded-full bg-amber-400/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-amber-300 border border-amber-400/25">
+                Dhako Spare Parts · {isAdmin ? "Admin" : "Staff"}
+              </span>
+              <h2 className="mt-1 text-2xl font-bold tracking-tight text-white">Dashboard Overview</h2>
+              <p className="text-sm text-emerald-100/80">Xaaladda guud ee meheradda maanta</p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5">
+            <Link
+              href="/sales/new"
+              className="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-emerald-950 shadow-md transition hover:bg-amber-300"
+            >
+              <Plus className="h-4 w-4" />
+              Iib Cusub
+            </Link>
+            <Link
+              href="/products"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-white/20"
+            >
+              <Cog className="h-4 w-4 text-amber-300" />
+              Alaabta
+            </Link>
+            <Link
+              href="/inventory"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-white/20"
+            >
+              <Warehouse className="h-4 w-4 text-amber-300" />
+              Inventory
+            </Link>
+          </div>
+        </div>
       </div>
 
       {/* Stats Grid */}
@@ -100,7 +142,7 @@ export default async function DashboardPage() {
         {visibleStats.map((stat) => (
           <div
             key={stat.title}
-            className="bg-white rounded-2xl border border-slate-200/80 p-5 shadow-sm card-hover"
+            className={`bg-white rounded-2xl border border-slate-200/80 ${stat.topBorder} p-5 shadow-sm card-hover`}
           >
             <div className="flex items-start justify-between mb-4">
               <div className={`stat-card-icon ${stat.iconBg}`}>
@@ -135,27 +177,32 @@ export default async function DashboardPage() {
       <div className="grid gap-6 lg:grid-cols-7">
         {/* Recent Sales */}
         <div className="lg:col-span-4 bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
-          <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100">
-            <div>
-              <h3 className="font-semibold text-slate-900">Iibkii Ugu Dambeeyay</h3>
-              <p className="text-xs text-slate-500 mt-0.5">6 iib oo ugu dambeeyay</p>
+          <div className="flex items-center justify-between px-6 py-4 border-b border-emerald-900/10 bg-emerald-50/40">
+            <div className="flex items-center gap-3">
+              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-100 text-emerald-800">
+                <Receipt className="h-4 w-4" />
+              </div>
+              <div>
+                <h3 className="font-semibold text-slate-900">Iibkii Ugu Dambeeyay</h3>
+                <p className="text-xs text-slate-500 mt-0.5">6 iib oo ugu dambeeyay</p>
+              </div>
             </div>
-            <a href="/sales" className="text-xs font-medium text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
+            <a href="/sales" className="text-xs font-semibold text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
               View all <ArrowUpRight className="h-3 w-3" />
             </a>
           </div>
           <div className="divide-y divide-slate-100">
             {!recentSales || recentSales.length === 0 ? (
               <div className="px-6 py-10 text-center">
-                <ShoppingCart className="h-8 w-8 text-slate-300 mx-auto mb-2" />
+                <Receipt className="h-8 w-8 text-slate-300 mx-auto mb-2" />
                 <p className="text-sm text-slate-400">Iib ma jirto weli</p>
               </div>
             ) : (
               recentSales.map((sale) => (
                 <div key={sale.id} className="flex items-center justify-between px-6 py-3.5 table-row-hover">
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center shrink-0">
-                      <ShoppingCart className="h-3.5 w-3.5 text-slate-500" />
+                    <div className="w-8 h-8 rounded-full bg-emerald-50 border border-emerald-200/60 flex items-center justify-center shrink-0">
+                      <Receipt className="h-3.5 w-3.5 text-emerald-700" />
                     </div>
                     <div>
                       <p className="text-sm font-medium text-slate-800">
@@ -186,12 +233,17 @@ export default async function DashboardPage() {
 
         {/* Low Stock */}
         <div className="lg:col-span-3 bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
-          <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100">
-            <div>
-              <h3 className="font-semibold text-slate-900">Low Stock Alert</h3>
-              <p className="text-xs text-slate-500 mt-0.5">Alaabta dhammaanaysa</p>
+          <div className="flex items-center justify-between px-6 py-4 border-b border-amber-500/15 bg-amber-50/40">
+            <div className="flex items-center gap-3">
+              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-amber-100 text-amber-700">
+                <AlertTriangle className="h-4 w-4" />
+              </div>
+              <div>
+                <h3 className="font-semibold text-slate-900">Low Stock Alert</h3>
+                <p className="text-xs text-slate-500 mt-0.5">Alaabta dhammaanaysa</p>
+              </div>
             </div>
-            <a href="/products" className="text-xs font-medium text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
+            <a href="/products" className="text-xs font-semibold text-emerald-700 hover:text-emerald-900 transition-colors flex items-center gap-1">
               View all <ArrowUpRight className="h-3 w-3" />
             </a>
           </div>

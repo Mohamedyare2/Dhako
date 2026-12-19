@@ -60,7 +60,7 @@ export function Header({ setMobileMenuOpen }: { setMobileMenuOpen: (open: boolea
   const pageInfo = matchedKey ? pageTitles[matchedKey] : { title: "Dhako", desc: "" };
 
   return (
-    <header className="sticky top-0 z-30 flex h-16 items-center gap-4 border-b border-slate-200 bg-white/90 backdrop-blur-sm px-4 md:px-6 shadow-sm">
+    <header className="sticky top-0 z-30 flex h-16 items-center gap-4 border-b border-emerald-900/10 bg-white/95 backdrop-blur-sm px-4 md:px-6 shadow-sm">
       {/* Mobile menu button */}
       <Button
         variant="ghost"
@@ -83,7 +83,10 @@ export function Header({ setMobileMenuOpen }: { setMobileMenuOpen: (open: boolea
       <div className="flex-1" />
 
       {/* Right side actions */}
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-2.5">
+        <span className="hidden sm:inline-flex items-center rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800">
+          {userRole}
+        </span>
         {/* Settings shortcut (Admin only) */}
         {isAdmin && (
           <Link href="/settings">
